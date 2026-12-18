@@ -38,6 +38,8 @@ You'll be asked to sign in to Vercel in your browser the first time.
 
 No build step. **Custom domain:** add it in your host's settings, then point your DNS there (remove it from Framer first).
 
+**Mintlify docs on Vercel:** `vercel.json` proxies `/docs` and the required Mintlify assets and API requests to `exopai.mintlify.site`. Set the Mintlify publishing domain to `https://exop-eight.vercel.app/docs` for subpath hosting.
+
 **Update the design later:** change it in Framer → publish → export again → redeploy.
 
 ---
