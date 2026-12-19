@@ -32,7 +32,7 @@
       <button class="nav-i" data-scr="insights"><i data-i="chart"></i><span>Insights</span></button>
       <button class="nav-i" data-scr="calendar"><i data-i="cal"></i><span>Calendar</span></button>
       <span class="nav-sec">Research</span>
-      <button class="nav-i" data-scr="extracts"><i data-i="dl"></i><span>Extracts</span><span class="chip" id="ex-count">0</span></button>
+      <button class="nav-i" data-scr="extracts"><i data-i="dl"></i><span>Profiles</span><span class="chip" id="ex-count">0</span></button>
       <span class="nav-sec">Writing</span>
       <button class="nav-i" data-scr="skills"><i data-i="book"></i><span>Agent Skills</span></button>
       <span class="nav-sec">Account</span>
@@ -123,7 +123,7 @@
     <!-- Calendar -->
     <section id="scr-calendar" hidden>
       <div class="page">
-        <div class="phead"><h1>Calendar</h1><p>One month at a time. Each cell is total <b>actions</b> that day (replies, posts, likes, follows, DMs). Pick a day for the breakdown.</p></div>
+        <div class="phead"><h1>Calendar</h1><p>Each cell is total <b>actions</b> that day (replies, posts, likes, follows, DMs). Pick a day for action breakdown.</p></div>
         <div class="cells kpi4" id="cal-stats"></div>
         <div class="cells"><div class="cell2"><div class="ct"><div><h2>Followers</h2><p>Last 30 days, read when you open your own profile.</p></div><span class="big num" id="fol-delta"></span></div><div class="lchart" id="fol-chart"></div></div></div>
         <div class="toolbar cal-mo-bar" id="cal-mo-bar"></div>
@@ -228,7 +228,7 @@
     <section id="scr-extracts" hidden>
       <div class="page">
         <div id="ex-listv">
-          <div class="phead"><div class="label">Research <span class="br">/</span> <em>Extracts</em></div><div class="ph-row"><div><h1>Extracts</h1><p>Everyone you extracted on X.</p></div>
+          <div class="phead"><div class="label">Research <span class="br">/</span> <em>Profiles</em></div><div class="ph-row"><div><h1>Profiles</h1><p>Everyone you've saved from X.</p></div>
             <p class="exhint"><i data-i="dl"></i>To add one: open a profile on X and press <b>⇣ Extract</b> in the ExOP row.</p></div></div>
                     <div class="toolbar"><input class="field2" id="ex-q" type="search" placeholder="Search people" aria-label="Search people"><label class="monon exlab">Sort <select class="field2" id="ex-sort" style="width:auto"><option value="updatedAt">Last extracted</option><option value="n">Most posts</option><option value="icp">ICP score</option></select></label></div>
           <div id="ex-table"></div>
@@ -239,7 +239,7 @@
 
     <section id="scr-settings" hidden>
       <div class="page">
-        <div class="phead"><h1>API &amp; settings</h1><p>Your key stays in this browser and is sent only to the provider you pick.</p></div>
+        <div class="phead"><h1>Settings</h1><p>Your key stays in this browser and is sent only to the provider you pick.</p></div>
         <div class="cells"><div class="cell2"><div class="frows" id="profile-fields">
           <div class="frow prof-duo">
             <div class="prof-field"><b>Name</b><input class="field2" id="s-profile-name" maxlength="100" placeholder="Display name" aria-label="Name"></div>
