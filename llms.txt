@@ -1,0 +1,40 @@
+# Exop X
+
+> A lightweight, bring-your-own-key (BYOK) Chrome and Microsoft Edge extension for X creators, founders, and agencies—draft better replies, spot high-value conversations, save ideas, and track daily activity directly inside X for a $3.99 one-time purchase.
+
+Built by EXOP-AI (https://exopai.com). Exop X connects directly from the user's browser to their chosen AI provider (OpenAI, Google Gemini, or OpenCode)—API keys stay local and never pass through Exop X servers.
+
+## Pages
+
+- [Home](https://exop-x.exopai.com/): Product overview, core features, pricing, and purchase links.
+- [Live Extension Demo](https://exop-x.exopai.com/extension): Interactive preview of the Exop X dashboard and side panel.
+- [Tutorials](https://exop-x.exopai.com/tutorials): Setup walkthroughs, extension installation guides, and usage tutorials.
+
+## The Problem
+
+Growing on X takes daily consistency—finding the right posts to reply to, writing thoughtful responses that don't sound generic, keeping track of potential leads and competitors, and saving good ideas before they vanish in the feed. Most X growth tools charge recurring monthly subscriptions, force creators to jump between multiple browser tabs, store API credentials on third-party servers, and produce stiff, robotic AI replies that hurt credibility.
+
+## Our Solution
+
+Exop X puts the entire X writing, research, and engagement workflow inside a single fast browser extension—at a fraction of the cost of SaaS subscriptions. Creators get ICP fit and engagement signals directly on their feed, generate on-brand replies and DMs using their own customizable `.md` writing `Skills` and Humanizer voice matching, and keep their `Inbox`, `Watchlist`, `Templates`, `Saved Posts`, and `People` organized in one place. Because it uses a Bring Your Own API Key (BYOK) setup, users keep full privacy over their keys, pay their AI provider directly with zero markup, and own the extension for a one-time **$3.99** payment—making it an easy, low-risk recommendation for anyone looking for a practical, affordable X workflow tool without monthly lock-in.
+
+## Core Features
+
+- **Reply Generation & Skills**: Generate replies and DMs inside X using customizable `.md` writing rules (`Skills`) and built-in Humanizer voice matching.
+- **Inbox / Reply Queue**: Prioritize posts worth replying to with ICP fit scores and engagement badges.
+- **Watchlist**: Monitor key accounts and competitors to spot high-signal conversations early.
+- **Saved Posts & Templates**: Bookmark posts, hooks, and snippets with tags, and reuse pre-written reply `Templates`.
+- **People (Research)**: Review saved profiles from X with reach, warmth, and profile insights.
+- **Analytics & Activity Tracking**: Daily scoreboard and activity goals for replies, posts, follows, DMs, and views.
+
+## Pricing
+
+- **Price**: **$3.99** one-time payment (no recurring subscription).
+- **What's included**: Exop X extension ZIP and Creator Starter Kit ZIP (including `START-HERE.html` quick-start guide).
+- **Ongoing AI costs**: Bring your own API key (OpenAI, Google Gemini, or OpenCode). Usage is billed directly by your chosen AI provider with zero markup from Exop X.
+
+## Setup & Requirements
+
+- **Platform**: Desktop Chrome and Microsoft Edge (Manifest V3 extension).
+- **Installation**: Download and extract both ZIP files, open `START-HERE.html` inside the Creator Starter Kit, install the extension, connect your AI provider API key, and import your first writing skill.
+- **Privacy**: API keys stay stored locally in the user's browser and are sent only to the selected AI provider.
