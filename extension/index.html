@@ -21,9 +21,9 @@
     <nav class="nav" id="nav">
       <button class="nav-i" data-scr="today" aria-current="page"><i data-i="home"></i><span>Scoreboard</span></button>
       <span class="nav-sec">Engage</span>
-      <button class="nav-i" data-scr="queue"><i data-i="reply"></i><span>Reply queue</span><span class="chip heat" id="queue-count">0</span></button>
+      <button class="nav-i" data-scr="queue"><i data-i="reply"></i><span>Inbox</span><span class="chip heat" id="queue-count">0</span></button>
       <button class="nav-i" data-scr="watch"><i data-i="eye"></i><span>Watch list</span><span class="chip heat" id="watch-count" hidden>0</span></button>
-      <button class="nav-i" data-scr="replies"><i data-i="quote"></i><span>Saved replies</span><span class="chip" id="replies-count">0</span></button>
+      <button class="nav-i" data-scr="replies"><i data-i="quote"></i><span>Templates</span><span class="chip" id="replies-count">0</span></button>
       <span class="nav-sec">Content</span>
       <button class="nav-i" data-scr="saved"><i data-i="bookmark"></i><span>Saved posts</span><span class="chip heat" id="saved-count">0</span></button>
       <button class="nav-i" data-scr="trends"><i data-i="trend"></i><span>Trend Studio</span></button>
@@ -34,9 +34,9 @@
       <span class="nav-sec">Research</span>
       <button class="nav-i" data-scr="extracts"><i data-i="dl"></i><span>Extracts</span><span class="chip" id="ex-count">0</span></button>
       <span class="nav-sec">Writing</span>
-      <button class="nav-i" data-scr="skills"><i data-i="book"></i><span>Skills</span></button>
+      <button class="nav-i" data-scr="skills"><i data-i="book"></i><span>Agent Skills</span></button>
       <span class="nav-sec">Account</span>
-      <button class="nav-i" data-scr="settings"><i data-i="sliders"></i><span>API &amp; settings</span></button>
+      <button class="nav-i" data-scr="settings"><i data-i="sliders"></i><span>Setting</span></button>
     </nav>
     </div>
     <div class="acct-wrap" id="acct-wrap">
@@ -90,7 +90,7 @@
     <!-- Reply queue -->
     <section id="scr-queue" hidden>
       <div class="page">
-        <div class="phead"><h1>Reply queue</h1><p>New posts from your ICP 7+ accounts and watch list, one row per person.</p></div>
+        <div class="phead"><h1>To reply</h1><p>People on X are waiting for your reply.</p></div>
         <details class="helpbox" id="wr-help"><summary>How the reply score works</summary>
           <p>Every post on X gets a score from 0 to 100: how many people your reply could reach. <b class="b-now">Reply now</b> is 70+, <b class="b-ok">Worth it</b> 40–69, <b class="b-skip">Skip</b> under 40. Hover a score on X to see that post's reasons.</p>
           <table class="htable"><thead><tr><th>Part</th><th>Weight</th><th>Best when</th></tr></thead><tbody>
