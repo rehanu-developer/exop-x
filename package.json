@@ -12,5 +12,8 @@
     "serve": "preview-server.mjs",
     "http-server": "preview-server.mjs",
     "live-server": "preview-server.mjs"
+  },
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
   }
 }
